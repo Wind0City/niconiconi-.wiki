@@ -1,3 +1,9 @@
-Welcome to the niconiconi- wiki!
 <html>
-<\html>
+	<head>
+	         <title>你好，HTML</title>
+	         <meta charset ="utf-8">
+	</head>
+	<body>
+	       welcome to html!
+	</body>
+</html>
